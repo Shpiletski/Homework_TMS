@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="Homework_1/Homework_1.csproj" />
+  <Project Path="ConsoleApp1/Homework_4.1.csproj" Id="78a67929-2bed-452a-8496-1f0b94a2203d" />
+  <Project Path="Homework_1/Homework_4.2.csproj" />
+  <Project Path="Homework_4.3/Homework_4.3.csproj" Id="a35ffc4d-5060-41ea-9ddb-0a0c0a3b3f63" />
 </Solution>
